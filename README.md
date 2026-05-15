@@ -167,5 +167,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 This project is licensed under the MIT License - see the `LICENSE` file for details.
 
 <div align="center">
-  <p>Made with ❤️ by the YAsh Raj</p>
+  <p>Made with ❤️ by the Avi Raj</p>
 </div>
